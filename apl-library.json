@@ -1,20 +1,20 @@
 {
-  "name": "rio_cogeo",
-  "package": "rio-cogeo",
-  "version": "1.0.0",
-  "title": "مكتبة rio_cogeo — مكتبة rio_cogeo للغة APL للغة APL",
-  "description": "مكتبة rio_cogeo للغة APL. كلمات عربية للغة APL تلف حزمة rio_cogeo.",
-  "entry": "rio_cogeo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rio-cogeo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rio_cogeo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rio_cogeo"
+ "name": "rio_cogeo",
+ "package": "rio-cogeo",
+ "version": "1.0.0",
+ "title": "مكتبة rio_cogeo للغة APL",
+ "description": "مكتبة rio_cogeo للغة APL. كلمات عربية للغة APL تلف حزمة rio_cogeo.",
+ "entry": "rio_cogeo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rio-cogeo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rio_cogeo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rio_cogeo"
 }

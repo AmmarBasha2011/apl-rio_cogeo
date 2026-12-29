@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة rio_cogeo للغة APL
 
 مكتبة rio_cogeo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rio_cogeo`.
